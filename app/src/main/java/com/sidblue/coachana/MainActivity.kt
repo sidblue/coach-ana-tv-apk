@@ -34,6 +34,9 @@ class MainActivity : AppCompatActivity() {
         // Append "ShieldTV" so Coach Ana's auto-TV mode triggers immediately
         settings.userAgentString = settings.userAgentString + " ShieldTV"
 
+        // Scale the page down to 80% so more fits on the Shield TV screen
+        webView.setInitialScale(80)
+
         webView.webViewClient = WebViewClient()
         webView.webChromeClient = WebChromeClient()
 
